@@ -11,6 +11,7 @@ Iniciado em maio/2026 para conseguir o meu primeiro emprego como desenvolvedor. 
 POO/
 └── src/
     ├── ContaBancaria.java
+    ├── Produto.java
     └── Main.java
 ```
 
@@ -20,8 +21,9 @@ POO/
 
 | Arquivo | Descrição | Conceitos praticados |
 |---|---|---|
-| `ContaBancaria.java` | Classe com atributos, construtor e métodos | classes, objetos, `this`, construtores |
-| `Main.java` | Cria objetos e testa os métodos da ContaBancaria | instanciação, chamada de métodos |
+| `ContaBancaria.java` | Classe com atributos, construtor e métodos bancários | classes, objetos, `this`, construtores |
+| `Produto.java` | Classe com `toString` e cálculo de total | `toString`, `@Override`, métodos com retorno |
+| `Main.java` | Cria objetos e testa as duas classes | instanciação, comparação de objetos, `printf` |
 
 ---
 
@@ -57,7 +59,7 @@ git clone https://github.com/israeloscar/POO.git
 
 Ou pelo terminal:
 ```bash
-javac src/ContaBancaria.java src/Main.java
+javac src/ContaBancaria.java src/Produto.java src/Main.java
 java -cp src Main
 ```
 
